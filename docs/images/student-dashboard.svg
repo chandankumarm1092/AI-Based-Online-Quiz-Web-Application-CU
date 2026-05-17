@@ -1,0 +1,22 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#f4f7fb"/>
+  <rect x="40" y="40" width="1120" height="620" rx="26" fill="#ffffff" stroke="#18314f" stroke-width="3"/>
+  <rect x="40" y="40" width="290" height="620" rx="26" fill="#18314f"/>
+  <text x="90" y="120" font-size="38" font-family="Segoe UI, sans-serif" fill="#ffffff">Student Hub</text>
+  <rect x="380" y="90" width="220" height="130" rx="20" fill="#ffe5bf"/>
+  <rect x="630" y="90" width="220" height="130" rx="20" fill="#dceaf7"/>
+  <rect x="880" y="90" width="220" height="130" rx="20" fill="#d6f2df"/>
+  <text x="410" y="140" font-size="22" font-family="Segoe UI, sans-serif" fill="#18314f">Accuracy</text>
+  <text x="410" y="190" font-size="40" font-family="Segoe UI, sans-serif" fill="#18314f">82%</text>
+  <text x="660" y="140" font-size="22" font-family="Segoe UI, sans-serif" fill="#18314f">Avg Score</text>
+  <text x="660" y="190" font-size="40" font-family="Segoe UI, sans-serif" fill="#18314f">76</text>
+  <text x="910" y="140" font-size="22" font-family="Segoe UI, sans-serif" fill="#18314f">Pace</text>
+  <text x="910" y="190" font-size="40" font-family="Segoe UI, sans-serif" fill="#18314f">18s</text>
+  <rect x="380" y="260" width="720" height="180" rx="20" fill="#fff8ef" stroke="#d6b98f"/>
+  <polyline points="430,390 520,350 610,320 700,300 790,270 880,250 970,230 1060,200" fill="none" stroke="#d96c06" stroke-width="6"/>
+  <text x="410" y="305" font-size="28" font-family="Segoe UI, sans-serif" fill="#18314f">Improvement Graph</text>
+  <rect x="380" y="470" width="340" height="140" rx="20" fill="#f4f7fb" stroke="#b9c7d8"/>
+  <rect x="760" y="470" width="340" height="140" rx="20" fill="#f4f7fb" stroke="#b9c7d8"/>
+  <text x="410" y="515" font-size="24" font-family="Segoe UI, sans-serif" fill="#18314f">Upcoming Quizzes</text>
+  <text x="790" y="515" font-size="24" font-family="Segoe UI, sans-serif" fill="#18314f">Notifications</text>
+</svg>
